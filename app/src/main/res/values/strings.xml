@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">jbearpRadio</string>
+
+    <string name="brand_jbearp">jbearp</string>
+    <string name="brand_radio">RADIO</string>
+    <string name="live_badge">EN VIVO</string>
+
+    <string name="status_stopped">Detenido</string>
+    <string name="status_buffering">Cargando stream…</string>
+    <string name="status_playing">En vivo • blog.jbearp.com</string>
+    <string name="status_paused">En pausa</string>
+    <string name="status_error">Revisa tu conexión</string>
+    <string name="status_no_network">Sin conexión a internet</string>
+
+    <string name="title_connecting">Conectando…</string>
+    <string name="title_error">Error de conexión</string>
+    <string name="title_no_network">Sin conexión</string>
+    <string name="title_default">jbearpRadio</string>
+
+    <string name="cd_play">Reproducir</string>
+    <string name="cd_resume">Reanudar</string>
+    <string name="cd_retry">Reintentar</string>
+    <string name="cd_pause">Pausar</string>
+
+    <string name="notification_channel_name">Radio</string>
+    <string name="notification_channel_desc">Reproducción de radio en vivo</string>
+    <string name="notification_default_song">Transmisión en vivo</string>
+    <string name="notification_action_pause">Pausar</string>
+    <string name="notification_action_play">Reproducir</string>
+    <string name="notification_action_stop">Detener</string>
+
+    <string name="permission_rationale_title">Notificaciones</string>
+    <string name="permission_rationale_body">jbearpRadio usa una notificación para mostrarte la canción actual y controlar la reproducción desde la pantalla de bloqueo. Podés desactivarla luego desde los ajustes del sistema.</string>
+    <string name="permission_rationale_confirm">Continuar</string>
+    <string name="permission_rationale_dismiss">Ahora no</string>
+
+    <string name="sleep_timer_title">Temporizador</string>
+    <string name="sleep_timer_option_15">15 minutos</string>
+    <string name="sleep_timer_option_30">30 minutos</string>
+    <string name="sleep_timer_option_45">45 minutos</string>
+    <string name="sleep_timer_option_60">60 minutos</string>
+    <string name="sleep_timer_cancel">Cancelar temporizador</string>
+    <string name="sleep_timer_active">Se apaga en %1$s</string>
+    <string name="sleep_timer_cd">Temporizador para apagar</string>
+
+    <string name="history_title">Últimas canciones</string>
+    <string name="history_empty">Todavía no sonó ninguna canción</string>
+    <string name="history_cd">Historial de canciones</string>
+    <string name="close_cd">Cerrar</string>
+
+    <string name="share_cd">Compartir</string>
+    <string name="share_text_with_song">Estoy escuchando \"%1$s\" en jbearpRadio 🎧\nhttps://blog.jbearp.com</string>
+    <string name="share_text_default">Escuchá jbearpRadio 🎧\nhttps://blog.jbearp.com</string>
+    <string name="share_chooser_title">Compartir jbearpRadio</string>
+
+    <string name="volume_cd">Volumen</string>
+
+    <string name="widget_play_cd">Reproducir</string>
+    <string name="widget_stop_cd">Detener</string>
+    <string name="widget_default_song">jbearpRadio</string>
+</resources>

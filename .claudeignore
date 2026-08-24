@@ -1,0 +1,6 @@
+# Build artifacts
+app/build/
+build/
+
+# Binary wrapper JAR
+gradle/wrapper/gradle-wrapper.jar
